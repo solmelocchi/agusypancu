@@ -118,7 +118,7 @@ const WEDDING_CONFIG = {
     address: "Lucas de Figueroa y Mendoza 879, Urca, Córdoba",
     mapEmbedQuery: "Parroquia María Madre del Redentor, Lucas de Figueroa y Mendoza 879, Córdoba",
     mapDirectionsQuery: "Parroquia María Madre del Redentor, Lucas de Figueroa y Mendoza 879, Córdoba",
-    mapsLink: "https://share.google/A64Gtpl87tn91eoua",
+    mapsLink: "", // vacío: "Cómo llegar" abre Google Maps con la ruta a mapDirectionsQuery
     icon: "church"
   },
 
@@ -132,7 +132,7 @@ const WEDDING_CONFIG = {
     address: "Av. Amadeo Sabattini 30, Unquillo, Córdoba",
     mapEmbedQuery: "Salón Agua Canta, Avenida Amadeo Sabattini 30, Unquillo, Córdoba",
     mapDirectionsQuery: "Salón Agua Canta, Avenida Amadeo Sabattini 30, Unquillo, Córdoba",
-    mapsLink: "https://share.google/oHW6QXZn0u5XjUZsg",
+    mapsLink: "", // vacío: "Cómo llegar" abre Google Maps con la ruta a mapDirectionsQuery
     icon: "cheers"
   },
 
